@@ -27,7 +27,7 @@ _merge = "none"
   # use [params.contact.email] instead.
   #email = "john.doe@example.com"
   description = "Sunset Coast Marine Trimming"
-  bio = "Unit 3, 1 Hurst Road  \nWattleup WA 6166  \n0424797023"
+  bio = "3/1 Hurst Road  \nWattleup   \nWestern Australia 6166  \n0424797023"
   avatar = "img/sunsetcoast.svg"
   favicon = "img/sunsetcoast.ico"
   error404 = "There is no such page."
